@@ -6,10 +6,10 @@
 
 ## Requirements
 
-* Java 8 or higher
-* Apache Maven 3.6 or higher
-* [keycache](https://github.com/LNRexpress/keycache) 1.2.1 or higher
-* [keycache-spring-boot-autoconfigure](https://github.com/LNRexpress/keycache-spring-boot-autoconfigure) 1.2.1.2 or higher
+* Java 21 or higher
+* Apache Maven 3.8.8 or higher
+* [keycache](https://github.com/LNRexpress/keycache) 2.0.0 or higher
+* [keycache-spring-boot-autoconfigure](https://github.com/LNRexpress/keycache-spring-boot-autoconfigure) 2.0.0 or higher
 
 ## Installation
 
@@ -25,7 +25,7 @@ mvn clean install
 <dependency>
     <groupId>com.nightsky</groupId>
     <artifactId>keycache-spring-boot-starter</artifactId>
-    <version>1.2.1.2</version>
+    <version>2.0.0</version>
 </dependency>
 ```
 
